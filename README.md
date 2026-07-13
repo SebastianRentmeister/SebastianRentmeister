@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, ich bin Sebastian #
 
-<!--
-**SebastianRentmeister/SebastianRentmeister** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich lerne derzeit Software Testing und baue Schritt für Schritt praktische Erfahrung
+im Bereich Quality Assurance auf. 
 
-Here are some ideas to get you started:
+In diesem GitHub-Profil dokumentiere ich meine Übungen, Testfälle und Projekte. 
+Mein Fokus liegt darauf, sauber zu arbeiten , kontinuierlich dazu zu lernen und meine
+Fähigkeiten mit jedem Projekt zu verbessern. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Aktuelle Schwerpunkte ## 
+
+- Software Testing (manuelles Testen)
+- Testfalldesign
+- Fehleranalyse und Dokumentation 
+- Kontinuierliches Lernen 
+
+Vielen Dank für deinen Besuch. 
+
